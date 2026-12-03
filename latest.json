@@ -1,0 +1,10 @@
+{
+    "version":  "1.6.0",
+    "setup":  "PcDeck-Setup-1.6.0.exe",
+    "apk":  "PcDeck-1.6.0.apk",
+    "date":  "2026-12-03",
+    "notes":  [
+                  "Monitor → \"O que está pesando?\": mostra os programas que mais usam o processador e a memória, a temperatura máxima e média da CPU, quanto tempo ela passou de 80°C e os picos de temperatura com os programas que estavam pesando na hora.",
+                  "O PC Deck agora grava o histórico de temperatura mesmo sem o celular conectado (últimas 12 horas)."
+              ]
+}
